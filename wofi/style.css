@@ -1,0 +1,68 @@
+/*
+Creator: Luky
+Created: 16.06.2026
+Updated: 31.08.2026
+Theme: Catppuccin Mocha
+*/
+
+@define-color base      #1e1e2e;
+@define-color mantle    #181825;
+@define-color surface0  #313244;
+@define-color surface1  #45475a;
+@define-color text      #cdd6f4;
+@define-color subtext0  #a6adc8;
+@define-color mauve     #cba6f7;
+@define-color lavender  #b4befe;
+
+* {
+  font-family: "JetBrainsMono Nerd Font", "JetBrains Mono Nerd", sans-serif;
+  font-weight: bold;
+}
+
+window {
+  background: linear-gradient(
+    @mantle 0%,
+    @base 100%
+  );
+  border: 2px solid @mauve;
+  border-radius: 3px;
+  font-family: Jetbrains Mono Nerd;
+  font-weight: regular;
+  font-size: 15;
+}
+
+#input {
+  background: @surface0;
+  border: 2px solid @surface1;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-left: 15px;
+  margin-right: 15px;
+  font-weight: bold;
+  color: @text;
+}
+
+#entry {
+  background: transparent;
+  border-radius: 0px;
+  margin-left: 20px;
+  margin-right: 20px;
+  font-weight: bold;
+  color: @subtext0;
+}
+
+#entry:selected {
+  background: @surface0;
+  border: 0px solid @base;
+  font-family: Jetbrains Mono Nerd;
+  font-weight: bold;
+  font-size: 16;
+  color: @lavender;
+}
+
+#scroll {
+  margin-bottom: 10px;
+}
+
+#outer-box {
+}
