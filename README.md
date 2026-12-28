@@ -8,7 +8,8 @@ The installer does make a backup of every folder it modifies
 ```
 git clone https://github.com/luky2110/luky-hypr-catppuccin-dots.git
 cd luky-hypr-catppuccin-dots
-installer.sh
+chmod +x installer.sh
+./installer.sh
 ```
 
 The next step will be installing the necessary programs, because without them your hyprland won't work properly.
