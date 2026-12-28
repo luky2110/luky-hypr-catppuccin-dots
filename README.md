@@ -2,6 +2,9 @@
 If you do not like something, change it youself but feel free to use it tho!
 
 # Installation
+
+The installer does make a backup of every folder it modifies
+
 ```
 git clone https://github.com/luky2110/luky-hypr-catppuccin-dots.git
 cd luky-hypr-catppuccin-dots
