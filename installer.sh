@@ -3,6 +3,8 @@
 mkdir backup
 mv ~/.config/alacritty ~/.config/fastfetch ~/.config/hypr ~/.config/waybar ~/.config/wofi backup
 mv alacritty fastfetch hypr waybar wofi ~/.config
+echo
+echo
 echo ----------------------------
 echo --- Files were installed ---
 echo ----------------------------
