@@ -1,6 +1,15 @@
 # Luky's Catppuccin Hyprland Dots
 If you do not like something, change it youself but feel free to use it tho!
 
+# Installation
+```
+git clone https://github.com/luky2110/luky-hypr-catppuccin-dots.git
+cd luky-hypr-catppuccin-dots
+installer.sh
+```
+
+The next step will be installing the necessary programs, because without them your hyprland won't work properly.
+
 # Program preferences
 
 File Explorer: Thunar (Super + E)
