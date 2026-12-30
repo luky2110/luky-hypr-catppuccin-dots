@@ -84,7 +84,7 @@ local mod = "SUPER"
 local term = "alacritty"
 local files = "thunar"
 local appmenu = "wofi"
-local browser = "brave-origin"
+local browser = "librewolf"
 local screenshot = "grimblast -f save area"
 
 ----------------
